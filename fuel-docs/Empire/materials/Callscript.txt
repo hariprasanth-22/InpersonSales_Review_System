@@ -1,0 +1,33 @@
+EMPIRE REAL ESTATE – STANDARD CALL SCRIPT
+
+1. Greeting
+- Agent should greet the customer politely.
+- Agent must mention the brand name "Empire".
+
+2. Self Introduction
+- Agent must introduce themselves by name.
+- Agent must mention they are calling from Empire Real Estate.
+
+3. Customer Requirement Discovery
+- Ask about budget range.
+- Ask preferred location.
+- Ask purpose (investment or self-use).
+
+4. Project Overview
+- Explain project location.
+- Mention plot size range.
+- Highlight key amenities.
+
+5. Pricing Discussion
+- Mention starting price clearly.
+- Explain booking amount.
+- Clarify payment schedule briefly.
+
+6. Site Visit Invitation
+- Invite customer for a site visit.
+- Suggest date and time.
+
+7. Closing
+- Thank the customer.
+- Confirm follow-up.
+- Close the call professionally.

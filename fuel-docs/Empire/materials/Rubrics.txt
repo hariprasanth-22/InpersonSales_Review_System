@@ -1,0 +1,41 @@
+project: Empire
+version: v2
+
+categories:
+  Greeting:
+    max_score: 9
+    parameters:
+      - Brand greeting
+      - Polite opening
+
+  Project_Knowledge:
+    max_score: 48
+    parameters:
+      - Correct project name
+      - Correct pricing
+      - Correct plot size
+      - RERA mention
+
+  Process_Knowledge:
+    max_score: 10
+    parameters:
+      - Booking amount explained
+      - Payment process explained
+
+  Soft_Skills:
+    max_score: 28
+    parameters:
+      - Tone and clarity
+      - Listening skills
+      - Objection handling
+
+  Closing:
+    max_score: 5
+    parameters:
+      - Site visit invitation
+      - Proper call closing
+
+rules:
+  - Score only what is explicitly present in transcript
+  - Use NA only when not applicable
+  - Evidence with timestamps is mandatory

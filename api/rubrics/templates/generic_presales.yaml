@@ -1,0 +1,100 @@
+# Universal template for real estate pre-sales calls
+# Copy this to create new client rubrics
+
+metadata:
+  name: "Generic Real Estate Pre-Sales Rubric"
+  client_id: "generic"
+  version: "2.0.0"
+  industry: "real_estate_presales"
+  description: "Universal quality rubric for real estate pre-sales call auditing"
+
+title: "Generic Real Estate Pre-Sales Call Quality Rubric"
+description: "Universal rubric for evaluating real estate pre-sales calls"
+
+categories:
+  - id: "greeting"
+    name: "Greeting & Introduction"
+    description: "Professional call opening and rapport building"
+    max_points: 15
+    sub_parameters:
+      - id: "professional_greeting"
+        name: "Professional Greeting"
+        description: "Agent greets customer professionally"
+        max_points: 15
+        scoring_guide:
+          "15": "Warm, professional greeting with customer name"
+          "10": "Professional greeting without personalization"
+          "5": "Basic greeting"
+          "0": "No greeting or unprofessional"
+        evidence_required:
+          - "Quote exact greeting with timestamp"
+
+  - id: "needs_discovery"
+    name: "Needs Discovery"
+    description: "Understanding customer requirements"
+    max_points: 25
+    sub_parameters:
+      - id: "requirement_gathering"
+        name: "Customer Requirement Gathering"
+        description: "Agent asks about budget, size, location preferences"
+        max_points: 25
+        scoring_guide:
+          "25": "Comprehensive discovery of all key requirements"
+          "15": "Good discovery with some missing details"
+          "10": "Basic discovery"
+          "0": "No attempt to understand requirements"
+        evidence_required:
+          - "List questions asked with timestamps"
+
+  - id: "presentation"
+    name: "Property Presentation"
+    description: "Presenting property details accurately"
+    max_points: 30
+    sub_parameters:
+      - id: "property_details"
+        name: "Property Details Accuracy"
+        description: "Accurate information about property features"
+        max_points: 30
+        is_fatal: true
+        scoring_guide:
+          "30": "All details accurate and comprehensive"
+          "20": "Mostly accurate with minor gaps"
+          "10": "Some inaccuracies"
+          "0": "Major inaccuracies or wrong information"
+        evidence_required:
+          - "List all facts mentioned with validation"
+
+  - id: "closing"
+    name: "Call Closure"
+    description: "Professional call conclusion"
+    max_points: 15
+    sub_parameters:
+      - id: "next_steps"
+        name: "Next Steps Provided"
+        description: "Clear next steps communicated"
+        max_points: 15
+        scoring_guide:
+          "15": "Clear, specific next steps with confirmation"
+          "10": "Next steps mentioned but not specific"
+          "5": "Vague next steps"
+          "0": "No next steps provided"
+        evidence_required:
+          - "Quote next steps with timestamp"
+
+  - id: "professionalism"
+    name: "Professional Conduct"
+    description: "Overall professionalism throughout call"
+    max_points: 15
+    sub_parameters:
+      - id: "tone_behavior"
+        name: "Tone and Behavior"
+        description: "Professional, courteous tone maintained"
+        max_points: 15
+        is_fatal: true
+        scoring_guide:
+          "15": "Excellent professional tone throughout"
+          "10": "Professional with minor lapses"
+          "5": "Acceptable but could improve"
+          "0": "Rude, unprofessional, or aggressive"
+        evidence_required:
+          - "Note tone indicators with timestamps"
